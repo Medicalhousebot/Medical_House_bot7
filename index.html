@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>جزوه کامل استئوپروز و متابولیسم کلسیم</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.4em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 15px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 900px;
+      border-radius: 16px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+    }
+    .toc ol li {
+      padding: 5px 0;
+      color: var(--accent1);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .toc ol li:hover { color: var(--primary); }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.25em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .section-header .icon {
+      font-size: 1.5em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-pink   { background: linear-gradient(135deg, #880e4f, #e91e63); }
+    .sh-brown  { background: linear-gradient(135deg, #4e342e, #8d6e63); }
+    .sh-cyan   { background: linear-gradient(135deg, #006064, #00acc1); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+    .sub-cyan   { border-top-color: #006064; }
+
+    .subsection h3 {
+      font-size: 1.15em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 5px 0 5px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    /* ===== تراز اصلاح شده متن لیست جهت پیشگیری از مشکلات سفاری ===== */
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* ===== TAGS / PILLS ===== */
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 2px 2px;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: var(--primary);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: top;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== HIGHLIGHT BADGE ===== */
+    .hbadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #fff176, #ffee58);
+      color: #4a2c00;
+      border: 1px solid #f9a825;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 3px solid #3949ab; }
+    .mc-green  { background: #e8f5e9; border-right: 3px solid #388e3c; }
+    .mc-red    { background: #ffebee; border-right: 3px solid #e53935; }
+    .mc-purple { background: #f3e5f5; border-right: 3px solid #8e24aa; }
+    .mc-orange { background: #fff3e0; border-right: 3px solid #f4511e; }
+    .mc-teal   { background: #e0f7fa; border-right: 3px solid #00838f; }
+    .mini-card h4 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    /* ===== KEY-VALUE ROW (اصلاح شده جهت پلتفرم‌های موبایل و سفاری) ===== */
+    .kv-row {
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline;
+    }
+
+    strong.em { color: #b71c1c; }
+    strong.em2 { color: #1565c0; }
+    strong.em3 { color: #2e7d32; }
+    strong.em4 { color: #6a1b9a; }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    /* کدهای CSS خالص جهت سازگاری و نمایش یادداشت در نمایشگر فایل آفلاین iOS */
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== ساختار پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="badge">📚 جزوه فارماکولوژی ۲</div>
+  <h1>استئوپروز و متابولیسم کلسیم</h1>
+  <div class="meta">
+    <div class="meta-item">🩺 شماره جلسه<span>جلسه ۷</span></div>
+    <div class="meta-item">✍️ تهیه‌کننده<span>احمدرضا عبداللهی‌پور</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+
+  </div>
+</div>
+
+<div class="toc">
+  <h3>📋 فهرست مطالب (جهت ناوبری سریع کلیک کنید)</h3>
+  <ol>
+    <li onclick="document.getElementById('sec-1').scrollIntoView({behavior: 'smooth'})">۱. مبانی استئوپروز و پاتوفیزیولوژی</li>
+    <li onclick="document.getElementById('sec-2').scrollIntoView({behavior: 'smooth'})">۲. عوامل مؤثر بر قدرت و تراکم استخوان</li>
+    <li onclick="document.getElementById('sec-3').scrollIntoView({behavior: 'smooth'})">۳. تشخیص و ارزیابی (T-score)</li>
+    <li onclick="document.getElementById('sec-4').scrollIntoView({behavior: 'smooth'})">۴. استئوپروز یائسگی (Postmenopausal Osteoporosis)</li>
+    <li onclick="document.getElementById('sec-5').scrollIntoView({behavior: 'smooth'})">۵. آزمایش‌های تشخیصی و بیماری‌های همراه</li>
+    <li onclick="document.getElementById('sec-6').scrollIntoView({behavior: 'smooth'})">۶. کلسیم: انواع، دوزها و عوارض جانبی</li>
+    <li onclick="document.getElementById('sec-7').scrollIntoView({behavior: 'smooth'})">۷. ویتامین D: متابولیسم، منابع و فرآورده‌ها</li>
+    <li onclick="document.getElementById('sec-8').scrollIntoView({behavior: 'smooth'})">۸. سنگ کلیه و ارتباط با کلسیم</li>
+    <li onclick="document.getElementById('sec-9').scrollIntoView({behavior: 'smooth'})">۹. معیارهای شروع درمان دارویی استئوپروز</li>
+    <li onclick="document.getElementById('sec-10').scrollIntoView({behavior: 'smooth'})">۱۰. داروهای اختصاصی استئوپروز</li>
+    <li onclick="document.getElementById('sec-11').scrollIntoView({behavior: 'smooth'})">۱۱. داروهای پیشرفته‌تر استئوپروز</li>
+  </ol>
+</div>
+
+<div class="main">
+
+  <!-- بخش ۱: مبانی استئوپروز -->
+  <div class="section-header sh-blue" id="sec-1">
+    <div class="icon">🦴</div>
+    <h2>مبانی استئوپروز و پاتوفیزیولوژی</h2>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>تعریف استئوپروز</h3>
+    <p>استئوپروز (پوکی استخوان) یک بیماری اسکلتی سیستمیک است که با <strong class="em">کاهش دانسیته توده استخوانی</strong> و <strong class="em">تخریب ساختار میکروسکوپی ماتریکس استخوان</strong> تعریف می‌شود. در این پاتولوژی بالینی:</p>
+    <ul class="list-styled list-blue">
+      <li><span class="li-content">تعادل میان برداشت (Bone Resorption) و رسوب کلسیم (Bone Deposition) در بافت استخوان برهم می‌خورد.</span></li>
+      <li><span class="li-content">مقاومت و کیفیت ساختاری استخوان‌ها به شدت کاهش می‌یابد.</span></li>
+      <li><span class="li-content">استخوان‌ها مستعد شکنندگی بالا گشته و بیمار در معرض شکستگی با ضربات خفیف قرار می‌گیرد.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>علائم بالینی و عوارض</h3>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>نکات پاتولوژیک کلیدی:</strong> درد استخوانی منتشر، غش رفتن شدید و ضعف دست و پا، و افزایش بسیار بالای خطر شکستگی‌های پاتولوژیک بدون تروما یا با ترومای ناچیز از تظاهرات مهم عوارض اسکلتی است.
+      </div>
+    </div>
+    <p>استئوپروز معمولاً یک پدیده کاملاً خاموش و بی‌علامت است تا زمانی که بیمار با یک شکستگی حاد به اورژانس مراجعه کند.</p>
+    <div class="grid2">
+      <div class="mini-card mc-red">
+        <h4>🔴 ستون فقرات و مهره‌ها</h4>
+        <p>شکستگی‌های فشاری (Compression Fractures)، قوز کمر (Kyphosis) و کاهش تدریجی قد بیمار.</p>
+      </div>
+      <div class="mini-card mc-red">
+        <h4>🔴 گردن فمور و لگن</h4>
+        <p>مخرب‌ترین نوع شکستگی با نرخ مرگ و میر بالا در سالمندان که نیاز به جراحی فوری دارد.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- بخش ۲: عوامل مؤثر بر قدرت استخوان -->
+  <div class="section-header sh-teal" id="sec-2">
+    <div class="icon">⚖️</div>
+    <h2>عوامل مؤثر بر قدرت و تراکم استخوان</h2>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h3>فاکتورهای فیزیکی و بیولوژیک قدرت استخوان</h3>
+    <p>مقاومت و استحکام استخوان‌ها در برابر فشارهای مکانیکی به چند فاکتور عمده بستگی دارد:</p>
+    <ul class="list-styled list-teal">
+      <li><span class="li-content"><strong class="em3">اندازه و شکل استخوان:</strong> هرچه استخوان‌ها بزرگ‌تر بوده و شکل استاندارد و بدون دفورمیتی داشته باشند، مقاومت مکانیکی بهتری دارند.</span></li>
+      <li><span class="li-content"><strong class="em3">وزن بدن و بار مکانیکی:</strong> افزایش منطقی وزن بدن باعث تحریک استئوبلاست‌ها و افزایش تراکم و پایداری استخوان می‌شود.</span></li>
+      <li><span class="li-content"><strong class="em3">ساختار ماتریکس و کلاژن استخوانی:</strong> وجود ماتریکس منظم و تراکم مواد معدنی بالا ضامن پایداری است.</span></li>
+      <li><span class="li-content"><strong class="em3">چرخه بازسازی استخوان (Bone Turn-over):</strong> بالانس دقیق میان تخریب توسط استئوکلاست‌ها و ساخت توسط استئوبلاست‌ها.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-green">
+    <h3>نقش ورزش‌های جهشی (Impact Exercises)</h3>
+    <div class="infobox ib-green">
+      <span class="ib-icon">🏃‍♂️</span>
+      <div>
+        <strong>مکانیسم بیومکانیکی:</strong> با هر پرش و ضربه در حین ورزش‌های جهشی، شکستگی‌های میکروسکوپی غیرپاتولوژیک (Micro-fractures) در استخوان رخ می‌دهد. ترمیم مداوم این نقاط باعث رسوب کلسیم بیشتر در ماتریکس و افزایش چشمگیر دانسیته استخوان می‌شود.
+      </div>
+    </div>
+    <p>جالب است بدانید که در عکس‌های رادیولوژی، خطوط شکستگی ترمیم شده به دلیل تراکم بسیار بالاتر کلسیم به صورت نقاط سفیدتر و متراکم‌تر دیده می‌شوند.</p>
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">💡</span>
+      <div>
+        <strong>نکته کاربردی:</strong> ورزش‌هایی مانند یوگا به دلیل نداشتن ضربات مکانیکی و جهشی، نقش قابل توجهی در افزایش تراکم و رسوب مواد معدنی در استخوان ندارند.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>تعادل بیولوژیک سلول‌های استخوانی</h3>
+    <div class="kv-row">
+      <span class="kv-key">استئوکلاست‌ها (Osteoclasts):</span>
+      <span class="kv-value">سلول‌های چندهسته‌ای غول‌پیکر با وظیفه هضم و تخریب ماتریکس قدیمی (Resorption).</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">استئوبلاست‌ها (Osteoblasts):</span>
+      <span class="kv-value">سلول‌های سازنده ماتریکس پروتئینی استخوان و هدایت‌کننده رسوب کلسیم و فسفر (Deposition).</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">در جوانی:</span>
+      <span class="kv-value">میزان ساخت با تخریب همخوانی داشته یا بر آن غلبه می‌کند.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">در کهنسالی و یائسگی:</span>
+      <span class="kv-value">فعالیت تخریبی استئوکلاست‌ها به شدت افزایش یافته و منجر به تحلیل استخوان می‌شود.</span>
+    </div>
+  </div>
+
+
+  <!-- بخش ۳: تشخیص و T-score -->
+  <div class="section-header sh-purple" id="sec-3">
+    <div class="icon">📊</div>
+    <h2>تشخیص و ارزیابی (T-score)</h2>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>دنسیتومتری استخوان (DEXA)</h3>
+    <p>استاندارد طلایی تشخیص سنجش تراکم مواد معدنی استخوان (BMD) روش جذب دوگانه پرتو ایکس (DEXA) است. مقادیر تراکم بر اساس انحراف معیار (SD) نسبت به جامعه مرجع مقایسه می‌شود.</p>
+    <div class="infobox ib-blue">
+      <span class="ib-icon">🔬</span>
+      <div>
+        <strong>مفهوم T-score:</strong> مقایسه تراکم مواد معدنی استخوان بیمار با میانگین تراکم استخوانی یک فرد جوان و سالم (بین ۲۰ تا ۳۰ سال) از همان جنس است.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>طبقه‌بندی تشخیصی بر اساس T-score</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>طبقه‌بندی بالینی</th>
+            <th>محدوده عددی T-score</th>
+            <th>اقدام مقتضی بالینی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tag tag-green">طبیعی (Normal)</span></td>
+            <td><strong>T-score ≥ -1</strong></td>
+            <td>حفظ سبک زندگی سالم و تامین کلسیم روزانه</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-yellow">استئوپنی (Osteopenia)</span></td>
+            <td><strong>-2.5 &lt; T-score &lt; -1</strong></td>
+            <td>ارزیابی ریسک با ابزار FRAX، پایش سالانه و اصلاح تغذیه</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-red">استئوپروز (Osteoporosis)</span></td>
+            <td><strong>T-score ≤ -2.5</strong></td>
+            <td>شروع فوری دارودرمانی اختصاصی با ضدتخریب‌ها</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-red">استئوپروز شدید</span></td>
+            <td><strong>T-score ≤ -2.5 به همراه شکستگی</strong></td>
+            <td>درمان دارویی تهاجمی‌تر و پایش مداوم بیومارکرها</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>پاتولوژی کودکان و نوجوانان:</strong> در کودکان و نوجوانانی که به سن بلوغ اسکلتی کامل نرسیده‌اند، استفاده از T-score خطای بالینی فاحش ایجاد می‌کند. در این رده سنی باید تراکم اسکلتی را بر اساس <strong>Z-score</strong> (مقایسه با همسالان خود) بسنجیم.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>رشد قدی و مداخلات دارویی هورمونی</h3>
+    <p>بیشترین و طلایی‌ترین دوره رشد قدی مربوط به سنین اولیه رشد (حدود ۴ تا ۵ سالگی) است:</p>
+    <ul class="list-styled list-blue">
+      <li><span class="li-content">اگر قرار به مداخله دارویی برای افزایش قد باشد، شروع درمان حتماً باید از سنین <strong>۵ تا ۶ سالگی</strong> آغاز شود.</span></li>
+      <li><span class="li-content">در سنین <strong>۱۰ تا ۱۲ سالگی</strong> این مداخلات عملاً بی‌تأثیر هستند؛ به ویژه در دختران که با وقوع بلوغ، صفحات رشد ناگهان بسته می‌شوند.</span></li>
+      <li><span class="li-content">در پسران تا حدی احتمال پاسخ‌دهی وجود دارد، اما در دختران هیچ‌گونه تأثیری گزارش نشده است.</span></li>
+    </ul>
+  </div>
+
+
+  <!-- بخش ۴: استئوپروز یائسگی -->
+  <div class="section-header sh-pink" id="sec-4">
+    <div class="icon">👩</div>
+    <h2>استئوپروز یائسگی (Postmenopausal Osteoporosis)</h2>
+  </div>
+
+  <div class="subsection sub-pink">
+    <h3>مکانیسم و اتیولوژی</h3>
+    <p>پوکی استخوان پس از یائسگی به عنوان یکی از چالش‌های اصلی سیستم‌های سلامت در جوامع شناخته می‌شود. کاهش ترشح هورمون استروژن از تخمدان‌ها و افزایش سن دو عامل کلیدی این وضعیت هستند.</p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">🔴</span>
+      <div>
+        <strong>مکانیسم حفاظتی استروژن:</strong> هورمون استروژن با مهار ترشح سایتوکاین‌های التهابی فعال‌کننده استئوکلاست‌ها، اثر ضدتخریبی (Anti-resorptive) شدیدی بر استخوان دارد. با قطع این هورمون، ریزش توده استخوانی شتاب مضاعفی می‌یابد.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>تاثیر سبک زندگی و پیشگیری در جوانی</h3>
+    <p>یکی از اساسی‌ترین فاکتورهای کاهش شدت استئوپروز یائسگی، افزایش "ذخیره توده استخوانی" در جوانی است:</p>
+    <ul class="list-styled list-red">
+      <li><span class="li-content">بروز تغییرات هورمونی یائسگی غیرقابل اجتناب است، اما افزایش تحرک و ورزش‌های جهشی منظم قبل از سن ۳۰ سالگی، بانک ذخیره کلسیم اسکلت را غنی می‌سازد.</span></li>
+      <li><span class="li-content">هرچه ذخیره توده استخوانی در جوانی بیشتر باشد، شیب سقوط و ورود فرد به محدوده استئوپنی و استئوپروز در سنین بالا ملایم‌تر خواهد بود.</span></li>
+    </ul>
+  </div>
+
+
+  <!-- بخش ۵: آزمایش‌های تشخیصی و بیماری‌های همراه -->
+  <div class="section-header sh-orange" id="sec-5">
+    <div class="icon">🔬</div>
+    <h2>آزمایش‌های تشخیصی و بیماری‌های همراه</h2>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h3>ارزیابی‌های آزمایشگاهی ضروری</h3>
+    <p>قبل از اقدام به شروع هرگونه درمان دارویی، انجام پنل آزمایشگاهی زیر الزامی است:</p>
+    <ul class="list-styled list-orange">
+      <li><span class="li-content"><strong class="em">کلسیم و فسفر سرم:</strong> جهت پایش مستقیم هومئوستاز معدنی.</span></li>
+      <li><span class="li-content"><strong class="em">سطح ۲۵-هیدروکسی ویتامین D:</strong> بهترین شاخص ارزیابی ذخیره ویتامین D در بدن.</span></li>
+      <li><span class="li-content"><strong class="em">عملکرد تیروئید و غدد پاراتیروئید:</strong> بررسی اتیولوژی‌های ثانویه مانند پرکاری تیروئید و هایپرپاراتیروئیدیسم.</span></li>
+      <li><span class="li-content"><strong class="em">عملکرد کلیه (BUN, Cr):</strong> پایش کارکرد دفع کلیوی به دلیل وابستگی شدید متابولیسم معدنی به کلیه.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>هایپرپاراتیروئیدیسم اولیه و برداشت استخوانی</h3>
+    <p>افزایش پاتولوژیک ترشح هورمون پاراتورمون (PTH) باعث تشدید فوق‌العاده برداشت کلسیم از استخوان‌ها جهت بالا نگه داشتن سطح سرمی کلسیم می‌شود.</p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>یافته‌های تشخیصی:</strong> هایپرکلسمی حاد همراه با افزایش هورمون PTH سرم. در موارد بسیار شدید پاتولوژیک، جهت نجات استخوان‌ها و کلیه‌ها نیاز به مداخله جراحی پاراتیروئیدکتومی خواهد بود.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>نارسایی مزمن کلیه (CKD) و استئودیستروفی کلیوی</h3>
+    <p>در بیماران مبتلا به نارسایی مزمن کلیه و دیالیزی، به دلیل از دست رفتن آنزیم ۱-آلفا هیدروکسیلاز در پارانشیم کلیه، ویتامین D به فرم فعال تبدیل نمی‌شود:</p>
+    <div class="kv-row">
+      <span class="kv-key">پیامد کلیوی اول:</span>
+      <span class="kv-value">افت شدید سطح کلسیم سرم به علت عدم جذب روده‌ای.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">پیامد کلیوی دوم:</span>
+      <span class="kv-value">افزایش ترشح جبرانی هورمون پاراتورمون (هایپرپاراتیروئیدیسم ثانویه).</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">بروز علامت بالینی اختصاصی:</span>
+      <span class="kv-value">تحلیل شدید استخوان‌ها به ویژه در سرانگشت اشاره (Fingerbone Resorption) که به قرص‌های کلسیم معمولی پاسخ نمی‌دهد.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">درمان قطعی:</span>
+      <span class="kv-value">پاراتیروئیدکتومی ساب‌توپال و تجویز فرم کاملاً فعال ویتامین D (کلسیتریول).</span>
+    </div>
+  </div>
+
+
+  <!-- بخش ۶: کلسیم: انواع، دوزها و عوارض -->
+  <div class="section-header sh-green" id="sec-6">
+    <div class="icon">💊</div>
+    <h2>کلسیم: انواع، دوزها و عوارض جانبی</h2>
+  </div>
+
+  <div class="subsection sub-green">
+    <h3>اصول تکمیلی رژیم غذایی و تجویز مکمل</h3>
+    <p>نیاز روزانه کلسیم در خانم‌های یائسه و آقایان بالای ۷۰ سال حدود <strong>۱۲۰۰ میلی‌گرم</strong> در روز و در مردان جوان <strong>۱۰۰۰ میلی‌گرم</strong> است. مقادیر مکمل تجویزی باید بر اساس تفاضل نیاز با میزان دریافت کلسیم از غذا محاسبه شود (مثلاً تجویز یک قرص ۵۰۰ میلی‌گرمی کمکی در کنار رژیم غذایی).</p>
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">🍼</span>
+      <div>
+        <strong>پدیاتری و اطفال:</strong> به دلیل فقر شدید فرهنگ مصرف لبنیات در کشور، برای کودکان در سنین رشد تجویز شربت کلسیم ترکیبی (مانند شربت <strong>Calci-k</strong>) به میزان یک قاشق غذاخوری شب‌ها توصیه می‌شود.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>مقایسه فارماکولوژیک املاح مختلف کلسیم</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ملح کلسیم</th>
+            <th>درصد کلسیم عنصری</th>
+            <th>پیش‌نیازهای جذب گوارشی</th>
+            <th>عوارض و کاربردهای اختصاصی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Calcium Carbonate</strong></td>
+            <td><span class="hbadge hb-green">40%</span></td>
+            <td>نیازمند محیط کاملاً اسیدی معده (مصرف همراه یا بلافاصله بعد از غذا)</td>
+            <td>ارزان‌ترین ملح، دارای تداخل با داروهای ضد اسید (PPIs)، یبوست‌زا</td>
+          </tr>
+          <tr>
+            <td><strong>Calcium Citrate</strong></td>
+            <td><span class="hbadge hb-blue">21%</span></td>
+            <td>جذب مستقل از pH معده (با یا بدون غذا)</td>
+            <td>مناسب بیماران تحت درمان با امپرازول، عوارض گوارشی کمتر، قرص‌های بزرگتر</td>
+          </tr>
+          <tr>
+            <td><strong>Calcium Gluconate</strong></td>
+            <td><span class="hbadge hb-orange">9%</span></td>
+            <td>ویژه تجویز داخل وریدی (IV)</td>
+            <td>مورد استفاده در بخش اورژانس و تعویض خون نوزادان مبتلا به ایکتر شدید</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>تداخلات و محدودیت‌های کلسیم کربنات</h3>
+    <p>کربنات کلسیم به دلیل حلالیت پایین برای جذب در روده، به محیط اسیدی نیاز مبرم دارد:</p>
+    <ul class="list-styled list-purple">
+      <li><span class="li-content">بیمارانی که داروهای مهارکننده پمپ پروتون (مانند امپرازول و پنتوپرازول) یا آنتی‌اسید مصرف می‌کنند، ترشح اسید معده‌شان به شدت کاهش یافته و جذب کربنات کلسیم در ماتریکس روده‌شان مختل می‌شود.</span></li>
+      <li><span class="li-content">در این دسته از بیماران حتماً باید ملح <strong>کلسیم سیترات</strong> که بدون نیاز به اسید معده جذب می‌شود، تجویز گردد.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>عوارض جانبی و سمیت کلسیم</h3>
+    <p>شایع‌ترین عوارض مکمل‌های خوراکی شامل یبوست، نفخ، تهوع و کرامپ‌های شکمی است. خطرناک‌ترین عارضه مصرف بی‌پروای مکمل‌ها، بروز <strong>هایپرکلسمی (Hypercalcemia)</strong> است.</p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong>پروتکل درمان اورژانسی هایپرکلسمی:</strong> هیدراتاسیون تهاجمی داخل وریدی با سرم نرمال سالین (Normal Saline 0.9%) جهت رقیق‌سازی کلسیم خون، به همراه داروی دیورتیک لوپ (مانند فورزماید) برای مهار بازجذب کلسیم در کلیه و دفع ادراری آن.
+      </div>
+    </div>
+  </div>
+
+
+  <!-- بخش ۷: ویتامین D: متابولیسم و فرآورده‌ها -->
+  <div class="section-header sh-indigo" id="sec-7">
+    <div class="icon">☀️</div>
+    <h2>ویتامین D: متابولیسم، منابع و فرآورده‌ها</h2>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h3>بیوسنتز و مراحل فعال‌سازی ویتامین D</h3>
+    <p>ویتامین D3 (Cholecalciferol) از طریق تابش نور خورشید به پوست یا از منابع غذایی و مکمل‌ها تامین می‌شود. این ماده برای فعال شدن باید دو مرحله هیدروکسیلاسیون را در ارگان‌های کبد و کلیه طی کند:</p>
+    <div class="kv-row">
+      <span class="kv-key">مرحله اول (هیدروکسیلاسیون کبدی):</span>
+      <span class="kv-value">تبدیل ویتامین D به فرم ۲۵-هیدروکسی ویتامین D (کلسیدیول) که فرم ارزیابی تشخیصی در خون است.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">مرحله دوم (هیدروکسیلاسیون کلیوی):</span>
+      <span class="kv-value">تحت تاثیر آنزیم ۱-آلفا هیدروکسیلاز به ۱,۲۵-دی‌هیدروکسی ویتامین D (کلسیتریول) تبدیل می‌شود که فرم فیزیولوژیک فعال است.</span>
+    </div>
+    <div class="infobox ib-teal">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong>تاثیر پاتولوژی انسداد صفراوی (کلستاز):</strong> ویتامین D محلول در چربی بوده و برای جذب کامل خود نیاز به نمک‌های صفراوی دارد. در بیماران مبتلا به کلستاز مزمن یا بیمارانی که کوله‌سیستکتومی (برداشتن کیسه صفرا) کرده‌اند، جذب مکمل‌های ویتامین D خوراکی به شدت افت می‌کند و باید از فرم‌های خاص تزریقی استفاده کنند.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>فارماکوپیک دوزینگ و اشکال دارویی</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نام فرآورده دارویی</th>
+            <th>دوز فرآورده</th>
+            <th>فواصل استاندارد تجویز</th>
+            <th>ملاحظات بالینی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>کپسول ژلاتینی ویتامین D3</strong></td>
+            <td>50,000 IU</td>
+            <td>ماهانه یک بار (پیشگیری) / هفتگی یک بار (درمان دفییشنسی به مدت ۸ هفته)</td>
+            <td>به دلیل حلالیت در چربی، مصرف دوزهای فوق‌العاده بالا منجر به رسوب در کبد و سمیت کبدی می‌گردد.</td>
+          </tr>
+          <tr>
+            <td><strong>آمپول عضلانی ویتامین D3</strong></td>
+            <td>300,000 IU</td>
+            <td>هر ۶ ماه یک بار تزریق عضلانی (IM)</td>
+            <td>ویژه افراد با سوءجذب شدید گوارشی یا عدم پذیرش درمان خوراکی.</td>
+          </tr>
+          <tr>
+            <td><strong>قرص ویتامین D3 روزانه</strong></td>
+            <td>1,000 IU</td>
+            <td>روزانه یک بار مصرف خوراکی همراه با غذا</td>
+            <td>دوز نگهدارنده استاندارد پس از اصلاح فقر ویتامینی.</td>
+          </tr>
+          <tr>
+            <td><strong>کپسول کلسیتریول (Calcitriol)</strong></td>
+            <td>0.25 mcg</td>
+            <td>روزانه بر اساس سطح کلسیم سرم</td>
+            <td>مخصوص بیماران مبتلا به نارسایی حاد یا مزمن کلیه (CKD) و دیالیزی‌ها.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <!-- بخش ۸: سنگ کلیه و ارتباط با کلسیم -->
+  <div class="section-header sh-red" id="sec-8">
+    <div class="icon">🔴</div>
+    <h2>سنگ کلیه و ارتباط با کلسیم</h2>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>اتیولوژی سنگ‌های اگزالات کلسیم</h3>
+    <p>بخش اعظم سنگ‌های کلیه از جنس کریستال‌های اگزالات کلسیم تشکیل می‌شوند. بسیاری از بیماران به اشتباه تصور می‌کنند که محدود کردن مصرف کلسیم رژیم غذایی باعث پیشگیری از سنگ کلیه می‌شود.</p>
+    <div class="infobox ib-green">
+      <span class="ib-icon">🥗</span>
+      <div>
+        <strong>پارادوکس کلسیم (Calcium Paradox):</strong> مصرف منظم لبنیات و کلسیم همراه با وعده غذایی منجر به پیوند کلسیم با اگزالات مواد غذایی در لومن روده می‌گردد. مجتمع بزرگ کلسیم-اگزالات قابلیت جذب نداشته و مستقیماً از مدفوع دفع می‌شود و در نتیجه از تشکیل سنگ در کلیه‌ها ممانعت می‌کند.
+      </div>
+    </div>
+    <p>برعکس، قطع مصرف کلسیم سبب جذب آزادانه اگزالات از روده، افزایش دفع کلیوی آن و نهایتاً رسوب شدید سنگ‌های اگزالاتی در بافت ادراری می‌شود.</p>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>مدیریت دارویی تیازیدی در استئوپروز و سنگ کلیه</h3>
+    <p>افزایش کلسیم ادرار ۲۴ ساعته (بیش از ۲۰۰۰ میلی‌گرم در روز) یکی از شاخص‌های اصلی تولید سنگ ادراری است.</p>
+    <div class="infobox ib-blue">
+      <span class="ib-icon">💊</span>
+      <div>
+        <strong>نقش درمانی دیورتیک‌های تیازیدی (مانند هیدروکلروتیازید):</strong> این داروها با افزایش بازجذب کلسیم از توبول‌های دیستال کلیه، دفع کلسیم در ادرار را به شدت کاهش داده و مانع از تشکیل سنگ کلیه می‌شوند. همچنین بازجذب کلسیم به خون تراکم توده استخوانی (BMD) را به طور ثانویه ارتقا می‌دهد.
+      </div>
+    </div>
+    <p>بنابراین در بیماران مبتلا به پوکی استخوان که سابقه همزمان سنگ کلیه اگزالات کلسیم دارند، ترکیب مکمل کلسیم به همراه یک تیازید، بهترین گزینه درمانی است.</p>
+  </div>
+
+
+  <!-- بخش ۹: معیارهای شروع درمان دارویی -->
+  <div class="section-header sh-brown" id="sec-9">
+    <div class="icon">💉</div>
+    <h2>معیارهای شروع درمان دارویی استئوپروز</h2>
+  </div>
+
+  <div class="subsection sub-brown">
+    <h3>چه زمانی درمان دارویی الزامی است؟</h3>
+    <p>بر اساس راهنماهای بالینی جهانی، دارودرمانی اختصاصی در شرایط زیر باید فوراً آغاز شود:</p>
+    <ul class="list-styled list-orange">
+      <li><span class="li-content">بیمار دارای تشخیص قطعی استئوپروز با T-score ≤ -2.5 باشد.</span></li>
+      <li><span class="li-content">وجود سابقه شکستگی پاتولوژیک بدون تروما در مچ دست، لگن یا مهره‌ها مستقل از عدد T-score.</span></li>
+      <li><span class="li-content">بیمار در محدوده استئوپنی (-1 تا -2.5) قرار داشته باشد، اما ابزار FRAX ریسک وقوع شکستگی ده ساله وی را بالا ارزیابی کند.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>پارامترهای ارزیابی ریسک شکستگی ابزار FRAX</h3>
+    <div class="kv-row">
+      <span class="kv-key">معیار اول شروع درمان:</span>
+      <span class="kv-value">احتمال شکستگی گردن فمور و لگن بیش از <strong>۳ درصد</strong> در ده سال آینده.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">معیار دوم شروع درمان:</span>
+      <span class="kv-value">احتمال شکستگی‌های ماژور اسکلتی بیش از <strong>۲۰ درصد</strong> در ده سال آینده.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">عوامل مستعدکننده ریسک:</span>
+      <span class="kv-value">مصرف طولانی‌مدت کورتیکواستروئیدها (بیش از ۳ ماه)، سن بالا، مصرف الکل، سیگار، و بیماری آرتریت روماتوئید.</span>
+    </div>
+  </div>
+
+
+  <!-- بخش ۱۰: داروهای اختصاصی استئوپروز -->
+  <div class="section-header sh-teal" id="sec-10">
+    <div class="icon">💊</div>
+    <h2>داروهای اختصاصی استئوپروز</h2>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h3>Raloxifene - خط اول زنان یائسه</h3>
+    <p>داروی رالوکسیفن به عنوان یک مدولاتور انتخابی گیرنده‌های استروژن (SERM) عمل می‌کند:</p>
+    <ul class="list-styled list-teal">
+      <li><span class="li-content"><strong>آگونیست استروژن در استخوان‌ها:</strong> مهار فوق‌العاده برداشت کلسیم و حفظ ساختار اسکلتی.</span></li>
+      <li><span class="li-content"><strong>آنتاگونیست استروژن در بافت پستان و رحم:</strong> برخلاف استروژن درمانی، خطر ابتلا به سرطان پستان را تا ۷۰٪ کاهش داده و ضخیم‌شدن مخاط رحم ایجاد نمی‌کند.</span></li>
+    </ul>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>منع مصرف مطلق رالوکسیفن:</strong> سابقه حوادث ترومبوآمبولیک (مانند ترومبوز ورید عمقی یا DVT، آمبولی ریه) و در وضعیت‌های بی‌حرکتی طولانی‌مدت به دلیل ریسک بالای لخته‌شدن خون.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h3>استروژن درمانی جایگزین (ERT/HRT)</h3>
+    <p>هرچند استروژن قوی‌ترین مهارکننده تحلیل استخوان بعد از یائسگی است، اما به دلیل عوارض جانبی شدید دیگر به عنوان خط اول درمانی استئوپروز تجویز نمی‌شود:</p>
+    <ul class="list-styled list-red">
+      <li><span class="li-content">افزایش چشمگیر حوادث قلبی عروقی، سکته‌های مغزی و آمبولی‌های کشنده در زنان بالای ۶۰ سال.</span></li>
+      <li><span class="li-content">در صورت نبود راهکار درمانی جایگزین، استروژن با کمترین دوز ممکن و کوتاه‌ترین زمان جهت تسکین علائم حاد گرگرفتگی در سنین اولیه یائسگی استفاده می‌شود.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h3>بیس‌فسفونات‌ها (Standard of Care)</h3>
+    <p>بیس‌فسفونات‌ها با اتصال قوی به کلسیم استخوان، توسط استئوکلاست‌ها بلعیده شده و آپوپتوز (مرگ برنامه‌ریزی‌شده) آنها را تحریک می‌کنند.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نام دارو</th>
+            <th>روش مصرف</th>
+            <th>فرکانس و دوزاژ بالینی</th>
+            <th>ملاحظات و محدودیت‌های کلیوی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Alendronate (Fosamax)</strong></td>
+            <td>خوراکی</td>
+            <td>70 mg به صورت هفتگی یک بار</td>
+            <td>در نارسایی کلیوی با CrCl &lt; 35 ml/min منع مصرف مطلق دارد.</td>
+          </tr>
+          <tr>
+            <td><strong>Risedronate (Actonel)</strong></td>
+            <td>خوراکی</td>
+            <td>35 mg هفتگی / 150 mg ماهانه</td>
+            <td>جایگزین آلندرونات در صورت بروز عوارض خفیف گوارشی.</td>
+          </tr>
+          <tr>
+            <td><strong>Zoledronic Acid (Reclast)</strong></td>
+            <td>تزریق داخل وریدی (IV)</td>
+            <td>5 mg انفوزیون آهسته سالانه یک بار</td>
+            <td>بسیار کارآمد در غلبه بر مشکلات پذیرش درمان خوراکی و اختلالات شدید مری.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h3>آموزش ضروری نحوه مصرف بیس‌فسفونات‌های خوراکی</h3>
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong>دستورالعمل حیاتی پدیده سوزش شدید مری (Esophagitis):</strong> بیمار باید قرص آلندرونات را صبح ناشتا، بلافاصله پس از بیدار شدن از خواب با یک لیوان کامل آب معمولی قورت دهد. تا ۳۰ دقیقه بعد از مصرف قرص نباید دراز بکشد، نباید هیچ ماده غذایی یا دارویی مصرف کند و از شکستن یا جویدن قرص به شدت اجتناب کند.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h3>عوارض جانبی نادر اما جدی بیس‌فسفونات‌ها</h3>
+    <p>علاوه بر اسهال، سردرد و استخوان‌درد شدید گذرا پس از تزریق وریدی، دو عارضه نادر ثبت شده است:</p>
+    <ul class="list-styled list-purple">
+      <li><span class="li-content"><strong>نکروز استخوان فک (ONJ):</strong> بیشتر در بیماران سرطانی دریافت‌کننده دوزهای بالای وریدی حین اقدامات تهاجمی دندانپزشکی رخ می‌دهد.</span></li>
+      <li><span class="li-content"><strong>شکستگی‌های غیرمعمول استخوان ران (Atypical Femoral Fractures):</strong> در اثر مصرف ممتد و بدون وقفه بیش از ۵ سال رخ می‌دهد.</span></li>
+      <li><span class="li-content"><strong>راهکار پیشگیرانه Drug Holiday:</strong> پیشنهاد می‌شود پس از ۳ تا ۵ سال مصرف مداوم بیس‌فسفونات، دارو به مدت ۱ الی ۲ سال تحت پایش مداوم تراکم استخوان قطع شود.</span></li>
+    </ul>
+  </div>
+
+
+  <!-- بخش ۱۱: داروهای پیشرفته‌تر استئوپروز -->
+  <div class="section-header sh-cyan" id="sec-11">
+    <div class="icon">🔬</div>
+    <h2>داروهای پیشرفته‌تر استئوپروز (سرفصل جلسات آینده)</h2>
+  </div>
+
+  <div class="subsection sub-cyan">
+    <h3>آشنایی اولیه با مکانیسم‌های درمان جدید</h3>
+    <p>در جلسات بعدی دارودرمانی این گزینه‌ها با جزییات پاتوفیزیولوژی بررسی خواهند شد:</p>
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h4>💉 Denosumab</h4>
+        <p>آنتی‌بادی مونوکلونال هدفمند علیه RANKL؛ تزریق زیرجلدی مهارکننده بسیار قدرتمند تخریب استئوکلاستی هر ۶ ماه یک‌بار.</p>
+      </div>
+      <div class="mini-card mc-green">
+        <h4>💊 Teriparatide</h4>
+        <p>آنالوگ هورمون پاراتیروئید انسانی (Recombinant PTH)؛ با دوزینگ روزانه زیرجلدی، استئوبلاست‌ها را جهت ساخت مستقیم استخوان تحریک می‌کند.</p>
+      </div>
+      <div class="mini-card mc-purple">
+        <h4>💉 Romosozumab</h4>
+        <p>آنتی‌بادی مونوکلونال مهارکننده اسکلروستین (Sclerostin)؛ القاگر سریع مسیر انابولیک ساخت استخوان جدید.</p>
+      </div>
+      <div class="mini-card mc-teal">
+        <h4>👃 Calcitonin</h4>
+        <p>اسپری بینی هورمون کلسیتونین؛ ضعیف‌تر از بیس‌فسفونات‌ها اما دارای خواص ضد درد عالی در شکستگی‌های حاد مهره‌ها.</p>
+      </div>
+    </div>
+  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <p>تهیه شده توسط احمدرضا عبداللهی پور</p>
+  <p>برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></p>
+</div>
+
+<!-- ===== نوار شناور ابزار چند پلتفرمی ===== -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const storageStateKey = "gi_pharma_session7_interactive_state";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null;
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "pharmacology_session7_interactive_output.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+
+</body>
+</html>
